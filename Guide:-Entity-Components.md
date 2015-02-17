@@ -43,7 +43,7 @@ public class MyComponent : EntityComponent, IUpdatable
 {
 	public void Update(TimeSpan elapsed)
 	{
-		Entity.Position += elapsed.PerSecond(new Vector3(1, 0, 0));
+		Entity.Transform.Position += elapsed.PerSecond(new Vector3(1, 0, 0));
 	}
 }
 ```
