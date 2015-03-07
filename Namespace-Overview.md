@@ -4,7 +4,7 @@ _This page was added to keep notes during development, it is currently very inco
 
 ## Subterran.dll
 - **Subterran** - Utilities and most fundamental components of Subterran projects.
-- **Subterran.Assembling** - Classes for serializing and working with Subterran files, which define how to assemble Subterran projects together.
+- **Subterran.Assembling** - Classes for assembling a Subterran project together from files.
 
 ## Subterran.Tests.dll
 Any namespaces in this project should mirror the namespaces they're testing.
