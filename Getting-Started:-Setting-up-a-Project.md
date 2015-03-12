@@ -1,4 +1,5 @@
 _This page is part of the [Getting Started](https://github.com/LaylConway/Subterran/wiki/Getting-Started) guide._
+_This information will soon be outdated as the next release of Subterran will include an new way of creating projects._
 
 ## Setting up your Development Environment
 
